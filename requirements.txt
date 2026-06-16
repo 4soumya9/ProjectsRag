@@ -1,0 +1,10 @@
+gradio
+python-dotenv
+langchain
+langchain-groq
+langchain-openai
+langchain-chroma
+langchain-huggingface
+chromadb
+sentence-transformers
+pytz
